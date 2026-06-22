@@ -1,36 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎀 Gen Z Birthday Website
 
-## Getting Started
+A pink, glittery, heart-filled birthday website template for the people you love the most. 💖
 
-First, run the development server:
+Built with bows, disco balls, photo memories, cute animations, and just the right amount of emotional damage.
+
+## 🌐 Live Demo
+
+👉 https://birthday-website-template-rqxnent5m.vercel.app/
+
+## ✨ Features
+
+* 🔍 Interactive birthday search experience
+* 🎀 Coquette / Pinterest-inspired aesthetic
+* 🪩 Floating disco balls, hearts, bows, and sparkles
+* 📸 Memory photo gallery
+* 💌 Personalized birthday message section
+* 🎂 Celebration finale
+* ⚡ Smooth animations with Framer Motion
+* 🎨 Easy customization for your special person
+
+## 🎁 Perfect For
+
+* Mom ❤️
+* Dad 💙
+* Partner 💕
+* Best Friend 🫶
+* Sibling 🌸
+* Literally anyone who deserves more than a boring birthday text
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/harshitagawas/birthday-website-template
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run locally:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 💖 Customization
 
-## Learn More
+### 1. Replace Photos
 
-To learn more about Next.js, take a look at the following resources:
+Swap the placeholder images with your own memories.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 2. Edit Content
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Update:
 
-## Deploy on Vercel
+* Name
+* Birthday message
+* Memories
+* Gallery photos
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 3. Make It Personal
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Add:
+
+* Inside jokes
+* Favorite songs
+* Shared memories
+* Special messages
+
+The more personal it is, the more magical it becomes ✨
+
+## 🛠️ Built With
+
+* Next.js
+* React
+* Tailwind CSS
+* Framer Motion
+
+## 🌟 Why I Built This
+
+I originally built this website as a birthday surprise for my mother.
+
+She loved it so much that I decided to turn it into a reusable template so others could create something special for the people they love too. 💖
+
+## 🤝 Contributing
+
+Feel free to:
+
+* Improve animations
+* Add new themes
+* Add music support
+* Create additional birthday experiences
+
+## ⭐ Support
+
+If you enjoyed this project, consider giving it a star.
+
+It helps more people discover it and keeps the disco balls spinning. 🪩✨
+
+---
+
+Made with love, caffeine, pink gradients, and an unreasonable number of disco balls. 🎀💖
