@@ -566,9 +566,6 @@ export default function Page() {
 
                 {/* Text content inside the note container, pushed down with pt-16 to avoid overlapping top graphic */}
                 <div className="relative z-10 font-semibold leading-relaxed px-4 pt-16 flex flex-col items-center justify-center">
-                  {/* <h4 className={`${fraunces.className} text-2xl font-black mb-4 text-white drop-shadow-sm`}>
-                    A Message For Momma 💌
-                  </h4> */}
                   <p className="text-sm md:text-xl text-[#89235B] leading-relaxed font-sans max-w-md text-center drop-shadow-sm">
                     Write your Wishes here
                   </p>
