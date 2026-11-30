@@ -524,7 +524,7 @@ export default function Page() {
           {/* Section 1: "its herrr" header & Bento Grid */}
           <div className="flex flex-col items-center w-full mt-8 mb-16">
             <h2 className={`${fraunces.className} text-6xl md:text-8xl font-black text-[#FFCAE4] drop-shadow-[0_0_25px_rgba(241,2,145,0.6)] tracking-tight mb-2 uppercase select-none`}>
-              its her's
+              it's Motu's
             </h2>
             <div className="w-[180px] h-[3px] bg-gradient-to-r from-transparent via-[#F10291] to-transparent mx-auto rounded-full mb-10" />
             
@@ -567,7 +567,8 @@ export default function Page() {
                 {/* Text content inside the note container, pushed down with pt-16 to avoid overlapping top graphic */}
                 <div className="relative z-10 font-semibold leading-relaxed px-4 pt-16 flex flex-col items-center justify-center">
                   <p className="text-sm md:text-xl text-[#89235B] leading-relaxed font-sans max-w-md text-center drop-shadow-sm">
-                    Write your Wishes here
+                    Happy Birthday to the person whom I first met and regretted why I have accepted his offer to start gym with him. It turns out to be the best decision of my life. Thanks for making our more colorful and caring for me more than I do. May you receive all the happiness you deserve.  
+
                   </p>
                 </div>
               </div>

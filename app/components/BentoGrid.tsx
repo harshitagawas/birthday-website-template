@@ -10,12 +10,12 @@ interface BentoCard {
 
 export default function BentoGrid() {
   const cards: BentoCard[] = [
-    { src: "/pic1.jpg", alt: "picture1", span: "col-span-1" },
+    { src: "/pic1.jpeg", alt: "picture1", span: "col-span-1" },
     { src: "/pic2.jpeg", alt: "picture2", span: "col-span-1" }, // aligned to col-span-1 to keep row math clean (1+1+2 = 4)
     { src: "/pic3.jpeg", alt: "picture3", span: "col-span-1 md:col-span-2" },
-    { src: "/pic4.jpg", alt: "picture4", span: "col-span-1 md:col-span-2" },
-    { src: "/pic5.jpg", alt: "picture5", span: "col-span-1" },
-    { src: "/pic6.jpg", alt: "picture6", span: "col-span-1" },
+    { src: "/pic4.jpeg", alt: "picture4", span: "col-span-1 md:col-span-2" },
+    { src: "/pic5.jpeg", alt: "picture5", span: "col-span-1" },
+    { src: "/pic6.jpeg", alt: "picture6", span: "col-span-1" },
   ];
 
   return (
